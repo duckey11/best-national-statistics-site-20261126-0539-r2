@@ -186,7 +186,7 @@ export function renderLabour(state) {
   </div>
   <div class="grid-2">
     ${card('Employment status, 2025', `<table class="tbl"><thead><tr><th>Status</th><th class="num">Share of employed</th></tr></thead><tbody>${statusRows}</tbody></table><p class="chart-note">Informal work remains large: about 58% of workers are self-employed or casual workers.</p>`)}
-    ${card('Survey notes', `<p>The figures come from the National Labour Force Survey (Sakernas), run twice a year in February and August across all provinces. The open unemployment rate counts people without work who are actively looking for a job, as a share of the labour force. Youth unemployment covers ages 15–24. The participation rate is the labour force as a share of the working-age population (15+). Figures are illustrative estimates.</p>`)}
+    ${card('How the survey works', `<p>The figures come from the National Labour Force Survey (Sakernas), run twice a year in February and August across all provinces. The open unemployment rate counts people without work who are actively looking for a job, as a share of the labour force. Youth unemployment covers ages 15–24. The participation rate is the labour force as a share of the working-age population (15+). Figures are illustrative estimates.</p>`)}
   </div>`;
 }
 
